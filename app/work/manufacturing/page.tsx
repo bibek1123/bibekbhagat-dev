@@ -11,6 +11,7 @@ export const metadata: Metadata = {
     title: "Dhruv Precision Components — B2B Manufacturing Web Design | bibekbhagat.dev",
     description: "Explore the technical engineering hierarchy and RFQ workflow designed by bibekbhagat.dev.",
     type: "website",
+    images: [{ url: siteConfig.ogImage, width: 1200, height: 630, alt: "Dhruv Precision Components — B2B Manufacturing Web Design" }],
   },
 };
 

@@ -11,6 +11,7 @@ export const metadata: Metadata = {
     title: "PureSmile Dental — Healthcare Web Design Portfolio | bibekbhagat.dev",
     description: "Discover modern, reassuring dental clinic web design and patient conversion flow built by bibekbhagat.dev.",
     type: "website",
+    images: [{ url: siteConfig.ogImage, width: 1200, height: 630, alt: "PureSmile Dental — Healthcare Web Design Portfolio" }],
   },
 };
 

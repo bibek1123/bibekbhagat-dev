@@ -38,7 +38,7 @@ export const metadata: Metadata = {
     siteName: siteConfig.name,
     images: [
       {
-        url: "/og-image.png",
+        url: siteConfig.ogImage,
         width: 1200,
         height: 630,
         alt: `${siteConfig.name} — Professional Websites for Indian Businesses`,
@@ -49,7 +49,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: `${siteConfig.name} — Professional Websites for Indian Businesses`,
     description: siteConfig.description,
-    images: ["/og-image.png"],
+    images: [siteConfig.ogImage],
   },
   robots: {
     index: true,

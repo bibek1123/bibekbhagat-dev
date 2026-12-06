@@ -11,6 +11,7 @@ export const metadata: Metadata = {
     title: "Arise Global Institute — Education Web Design Portfolio | bibekbhagat.dev",
     description: "Explore the ambitious study abroad portal and test prep UX designed by bibekbhagat.dev.",
     type: "website",
+    images: [{ url: siteConfig.ogImage, width: 1200, height: 630, alt: "Arise Global Institute — Education Web Design Portfolio" }],
   },
 };
 

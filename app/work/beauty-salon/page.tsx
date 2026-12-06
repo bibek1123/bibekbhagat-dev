@@ -11,6 +11,7 @@ export const metadata: Metadata = {
     title: "Velvet Room Studio — Luxury Beauty Web Design Portfolio | bibekbhagat.dev",
     description: "Explore the high-fashion editorial salon web design and reservation UX built by bibekbhagat.dev.",
     type: "website",
+    images: [{ url: siteConfig.ogImage, width: 1200, height: 630, alt: "Velvet Room Studio — Luxury Beauty Web Design Portfolio" }],
   },
 };
 

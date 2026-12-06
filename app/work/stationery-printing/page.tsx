@@ -11,6 +11,7 @@ export const metadata: Metadata = {
     title: "Roshni Stationery & Print — Web Design Portfolio | bibekbhagat.dev",
     description: "Explore the vibrant stationery catalogue and interactive print estimator designed by bibekbhagat.dev.",
     type: "website",
+    images: [{ url: siteConfig.ogImage, width: 1200, height: 630, alt: "Roshni Stationery & Print — Web Design Portfolio" }],
   },
 };
 

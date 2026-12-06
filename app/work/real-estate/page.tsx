@@ -11,6 +11,7 @@ export const metadata: Metadata = {
     title: "Arya Properties — Real Estate Web Design Portfolio | bibekbhagat.dev",
     description: "Explore the property discovery search interface and private walkthrough booking experience designed by bibekbhagat.dev.",
     type: "website",
+    images: [{ url: siteConfig.ogImage, width: 1200, height: 630, alt: "Arya Properties — Real Estate Web Design Portfolio" }],
   },
 };
 

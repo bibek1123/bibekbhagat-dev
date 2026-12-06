@@ -11,6 +11,7 @@ export const metadata: Metadata = {
     title: "The Ember Room — Restaurant Web Design Portfolio | bibekbhagat.dev",
     description: "Explore the culinary storytelling and table reservation experience designed by bibekbhagat.dev.",
     type: "website",
+    images: [{ url: siteConfig.ogImage, width: 1200, height: 630, alt: "The Ember Room — Restaurant Web Design Portfolio" }],
   },
 };
 

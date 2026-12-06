@@ -11,6 +11,7 @@ export const metadata: Metadata = {
     title: "FixKaro — Home Services Platform Web Design | bibekbhagat.dev",
     description: "Explore the utility-driven home services interface and booking flow designed by bibekbhagat.dev.",
     type: "website",
+    images: [{ url: siteConfig.ogImage, width: 1200, height: 630, alt: "FixKaro — Home Services Platform Web Design" }],
   },
 };
 
