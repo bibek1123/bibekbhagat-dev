@@ -17,6 +17,7 @@ const showcaseLinks = [
 ];
 
 const navigationLinks = [
+  { label: "New Year Offer (₹2,999)", href: "/offer" },
   { label: "Selected Work (10 Projects)", href: "/#work" },
   { label: "What Every Website Includes", href: "/#services" },
   { label: "Starter Package (₹14,999)", href: "/#pricing" },

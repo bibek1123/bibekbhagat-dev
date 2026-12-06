@@ -5,6 +5,7 @@ import { TrustStrip } from "@/components/sections/TrustStrip";
 import { OurWork } from "@/components/sections/OurWork";
 import { Services } from "@/components/sections/Services";
 import { CustomSolutions } from "@/components/sections/CustomSolutions";
+import { NewYearOffer } from "@/components/sections/NewYearOffer";
 import { Pricing } from "@/components/sections/Pricing";
 import { HowItWorks } from "@/components/sections/HowItWorks";
 import { About } from "@/components/sections/About";
@@ -86,6 +87,7 @@ export default function HomePage() {
         <OurWork />
         <Services />
         <CustomSolutions />
+        <NewYearOffer />
         <Pricing />
         <HowItWorks />
         <About />
