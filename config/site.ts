@@ -7,8 +7,8 @@ export const siteConfig = {
   tagline: "Professional Websites for Indian Businesses",
   description:
     "Modern, mobile-friendly websites for startups, local businesses, and MSMEs — professionally built without expensive agency pricing. Starting at ₹14,999.",
-  url: "https://bibekbhagat.dev",
-  ogImage: "https://www.bibekbhagat.dev/og-image-v2.png",
+  url: "https://www.bibekbhagat.dev",
+  ogImage: "https://www.bibekbhagat.dev/og-image-v3.jpg",
   email: process.env.NEXT_PUBLIC_CONTACT_EMAIL || "hello@bibekbhagat.dev",
   social: {
     linkedin: "https://linkedin.com/in/bibekbhagat",

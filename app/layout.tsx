@@ -41,6 +41,7 @@ export const metadata: Metadata = {
         url: siteConfig.ogImage,
         width: 1200,
         height: 630,
+        type: "image/jpeg",
         alt: `${siteConfig.name} — Professional Websites for Indian Businesses`,
       },
     ],
