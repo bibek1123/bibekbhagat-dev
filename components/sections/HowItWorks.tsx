@@ -18,7 +18,7 @@ const steps = [
     title: "Choose package + 50% advance",
     subtitle: "Scope & Kick-Off",
     description:
-      "I confirm the right package (Starter ₹6,999 or Business ₹12,999) or custom quote. Work kicks off upon receipt of the 50% advance.",
+      "I confirm the right package (Starter ₹14,999 or Business ₹24,999) or custom quote. Work kicks off upon receipt of the 50% advance.",
     icon: (
       <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
         <rect x="2" y="4" width="20" height="16" rx="2" />

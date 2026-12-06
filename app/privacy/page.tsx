@@ -32,7 +32,7 @@ export default function PrivacyPage() {
       <Container className="py-14">
         <div className="max-w-2xl mx-auto prose prose-gray">
           <h1 className="text-3xl font-bold text-gray-900 mb-2">Privacy Policy</h1>
-          <p className="text-sm text-gray-400 mb-8">Last updated: October 2024</p>
+          <p className="text-sm text-gray-400 mb-8">Last updated: December 2026</p>
 
           <div className="space-y-8 text-gray-700">
             <section>

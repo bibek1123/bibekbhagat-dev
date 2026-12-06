@@ -106,7 +106,7 @@ export function Hero() {
             <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border border-emerald-200/80 bg-emerald-50/70 w-fit mb-6 shadow-2xs">
               <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse shrink-0 shadow-[0_0_8px_rgba(16,185,129,0.7)]" />
               <span className="text-xs font-bold text-emerald-950 tracking-wide">
-                Professional Websites · Starting at ₹6,999
+                Professional Websites · Starting at ₹14,999
               </span>
             </div>
 

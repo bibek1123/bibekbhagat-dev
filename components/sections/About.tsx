@@ -119,7 +119,7 @@ const comparisonData = [
   {
     aspect: "Pricing & Overhead",
     agency: "Marked up to cover office & sales commissions",
-    direct: "Fixed transparent pricing (Starts ₹6,999)",
+    direct: "Fixed transparent pricing (Starts ₹14,999)",
   },
   {
     aspect: "Delivery Turnaround",
@@ -284,7 +284,7 @@ export function About() {
                 href="#pricing"
                 className="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl border border-gray-300 text-xs font-bold text-gray-700 bg-white hover:bg-gray-50 hover:border-gray-400 shadow-2xs transition-colors"
               >
-                <span>View Fixed Pricing (₹6,999)</span>
+                <span>View Fixed Pricing (₹14,999)</span>
                 <span aria-hidden="true">↓</span>
               </Link>
             </div>

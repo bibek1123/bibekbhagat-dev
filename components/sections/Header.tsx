@@ -176,7 +176,7 @@ export function Header() {
               Get a Free Quote
             </WhatsAppButton>
             <p className="text-center text-xs text-gray-400 m-0">
-              Direct conversation with Bibek · Starting ₹6,999
+              Direct conversation with Bibek · Starting ₹14,999
             </p>
           </div>
         </Container>

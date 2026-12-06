@@ -59,7 +59,7 @@ export function FinalCTA() {
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border border-white/20 bg-white/10 backdrop-blur-md mb-6 shadow-sm">
             <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
             <span className="text-xs font-bold text-white tracking-wide uppercase">
-              Websites Starting at ₹6,999 · 50% Advance
+              Websites Starting at ₹14,999 · 50% Advance
             </span>
           </div>
 

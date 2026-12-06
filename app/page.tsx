@@ -37,7 +37,7 @@ const structuredData = {
         "@type": "Country",
         name: "India",
       },
-      priceRange: "₹6,999 – ₹12,999",
+      priceRange: "₹14,999 – ₹24,999",
     },
     {
       "@type": "Person",

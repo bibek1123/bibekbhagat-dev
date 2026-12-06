@@ -25,8 +25,8 @@ export const pricingPackages: PricingPackage[] = [
   {
     id: "starter",
     name: "Starter",
-    price: "₹6,999",
-    priceNumeric: 6999,
+    price: "₹14,999",
+    priceNumeric: 14999,
     deliveryTime: "Typically 1–2 working days",
     description:
       "A clean, professional website to get your business online and looking great.",
@@ -50,8 +50,8 @@ export const pricingPackages: PricingPackage[] = [
   {
     id: "business",
     name: "Business",
-    price: "₹12,999",
-    priceNumeric: 12999,
+    price: "₹24,999",
+    priceNumeric: 24999,
     deliveryTime: "Typically 3–5 working days",
     badge: "Most Popular",
     description:

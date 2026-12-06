@@ -31,7 +31,7 @@ export default function TermsPage() {
       <Container className="py-14">
         <div className="max-w-2xl mx-auto">
           <h1 className="text-3xl font-bold text-gray-900 mb-2">Terms of Service</h1>
-          <p className="text-sm text-gray-400 mb-2">Last updated: October 2024</p>
+          <p className="text-sm text-gray-400 mb-2">Last updated: December 2026</p>
           <p className="text-sm text-gray-500 italic mb-8">
             This document outlines service terms in plain language. It is not legal advice.
           </p>

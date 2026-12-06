@@ -6,7 +6,7 @@ export const siteConfig = {
   name: "Bibek Bhagat",
   tagline: "Professional Websites for Indian Businesses",
   description:
-    "Modern, mobile-friendly websites for startups, local businesses, and MSMEs — professionally built without expensive agency pricing. Starting at ₹6,999.",
+    "Modern, mobile-friendly websites for startups, local businesses, and MSMEs — professionally built without expensive agency pricing. Starting at ₹14,999.",
   url: "https://bibekbhagat.dev",
   email: process.env.NEXT_PUBLIC_CONTACT_EMAIL || "hello@bibekbhagat.dev",
   social: {
@@ -63,9 +63,9 @@ export const whatsappConfig = {
   defaultMessage:
     "Hi Bibek, I'm interested in a website for my business.",
   starterMessage:
-    "Hi Bibek, I'm interested in the ₹6,999 Starter website package.",
+    "Hi Bibek, I'm interested in the ₹14,999 Starter website package.",
   businessMessage:
-    "Hi Bibek, I'm interested in the ₹12,999 Business website package.",
+    "Hi Bibek, I'm interested in the ₹24,999 Business website package.",
   customMessage:
     "Hi Bibek, I'd like to discuss a custom website requirement.",
 } as const;
