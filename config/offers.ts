@@ -26,19 +26,6 @@ export const newYearOfferConfig = {
 
 export const offerCreatives: OfferCreative[] = [
   {
-    id: "whatsapp-upgrade",
-    badge: "WhatsApp → Website",
-    title: "Upgrade From WhatsApp-Only Enquiries",
-    subtitle:
-      "Stop answering the same product, service, and delivery questions manually — showcase everything professionally.",
-    image: "/images/offers/whatsapp-to-website-offer.jpg",
-    imageAlt:
-      "Still taking business enquiries only through WhatsApp? Get your own business website starting at ₹2,999 (up to 80% off ₹14,999) before 31 December 2026",
-    ctaLabel: "Claim ₹2,999 Offer",
-    whatsappMessage:
-      "Hi Bibek, I'm taking enquiries on WhatsApp and want to book my business website under the ₹2,999 New Year offer (before 31 Dec 2026).",
-  },
-  {
     id: "new-year-special",
     badge: "New Year Launch",
     title: "Mobile-First, Fast Delivery & SEO Ready",
@@ -63,5 +50,18 @@ export const offerCreatives: OfferCreative[] = [
     ctaLabel: "Discuss My Website",
     whatsappMessage:
       "Hi Bibek, I saw the Turn Your Business Online New Year offer (starting at ₹2,999) and want to discuss a website for my business.",
+  },
+  {
+    id: "whatsapp-upgrade",
+    badge: "WhatsApp → Website",
+    title: "Upgrade From WhatsApp-Only Enquiries",
+    subtitle:
+      "Stop answering the same product, service, and delivery questions manually — showcase everything professionally.",
+    image: "/images/offers/whatsapp-to-website-offer.jpg",
+    imageAlt:
+      "Still taking business enquiries only through WhatsApp? Get your own business website starting at ₹2,999 (up to 80% off ₹14,999) before 31 December 2026",
+    ctaLabel: "Claim ₹2,999 Offer",
+    whatsappMessage:
+      "Hi Bibek, I'm taking enquiries on WhatsApp and want to book my business website under the ₹2,999 New Year offer (before 31 Dec 2026).",
   },
 ];
