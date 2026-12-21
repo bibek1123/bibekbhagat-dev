@@ -1,5 +1,6 @@
 import { Playfair_Display, Plus_Jakarta_Sans } from "next/font/google";
 import styles from "./christmas.module.css";
+import { ChristmasMetaPixel } from "./ChristmasMetaPixel";
 
 const playfairDisplay = Playfair_Display({
   subsets: ["latin"],
@@ -24,6 +25,7 @@ export default function ChristmasLayout({
     <div
       className={`${playfairDisplay.variable} ${plusJakartaSans.variable} ${styles.pageRoot}`}
     >
+      <ChristmasMetaPixel />
       {children}
     </div>
   );

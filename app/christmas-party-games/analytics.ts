@@ -28,12 +28,6 @@ export function trackChristmasPageView() {
     page_path: christmasProductConfig.slug,
   };
   trackGA4("view_item", payload);
-  trackPixel("ViewContent", {
-    content_name: christmasProductConfig.name,
-    content_type: "product",
-    currency: christmasProductConfig.currency,
-    value: christmasProductConfig.priceNumber,
-  });
 }
 
 export function trackChristmasCtaClick(ctaLocation: string) {
